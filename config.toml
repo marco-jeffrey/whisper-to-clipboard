@@ -1,0 +1,14 @@
+# Configuration for Whisper CLI
+
+# Shortcut to trigger recording (default: Command + F1). Change as needed.
+shortcut = "<cmd>+<f1>"
+
+# Model selection. Default is a fast, high‑quality model.
+# Available models (choose one):
+#   - "mlx-community/whisper-tiny"
+#   - "mlx-community/whisper-base"
+#   - "mlx-community/whisper-small"
+#   - "mlx-community/whisper-medium"
+#   - "mlx-community/whisper-large"
+#   - "mlx-community/whisper-large-v3-turbo"
+model = "mlx-community/whisper-large-v3-turbo"
